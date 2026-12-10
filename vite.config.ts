@@ -1,12 +1,12 @@
-import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import {defineConfig} from 'vite';
 
 export default defineConfig({
   base: '/Creative-Website/',
-  plugins: [react(), tailwindcss()],
+  plugins: [react()],
+  publicDir: false,
   build: {
-    // Frame sequence and loop video live in public/ and are served as-is.
     target: 'es2020',
+    assetsInlineLimit: 0,
   },
 });

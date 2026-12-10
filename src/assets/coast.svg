@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="620" viewBox="0 0 720 620">
+  <defs>
+    <pattern id="paper" width="13" height="17" patternUnits="userSpaceOnUse">
+      <path d="M2 2h1m6 6h1m-5 7h1" stroke="#253d37" stroke-opacity=".18"/>
+    </pattern>
+    <pattern id="roof" width="33" height="30" patternUnits="userSpaceOnUse" patternTransform="rotate(19)">
+      <path d="M2 0v30" stroke="#f9ead0" stroke-opacity=".45" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <path fill="#f2c467" d="M0 0h720v620H0z"/>
+  <circle cx="531" cy="163" r="82" fill="#f9e4a8"/>
+  <path fill="#82aba0" d="M0 283c83-18 146 8 235 2s154-19 236-6c97 14 163-5 249-1v342H0z"/>
+  <path fill="#3d766b" d="M0 362c106 15 149-18 235-7s174 17 260-2 155-4 225 1v266H0z"/>
+  <path fill="#eed8aa" d="M0 520c143-37 221-24 325-33s256-6 395-36v169H0z"/>
+  <g fill="none" stroke="#f8e7b6" stroke-width="4" stroke-linecap="round">
+    <path d="M25 319c39 4 76 3 105-1m430 5c38-3 62-4 91-2M49 444c28-6 59-8 84-8m423-28c34-7 77-10 121-7m-128 31c18-2 37-3 49-3"/>
+  </g>
+  <g fill="none" stroke="#3e5144" stroke-width="4" stroke-linecap="round">
+    <path d="M102 143q16-17 33 0 16-17 32 0m27-28q10-10 21 0 10-10 21 0"/>
+    <path d="M606 215q11-11 23 0 11-11 22 0"/>
+  </g>
+  <ellipse cx="361" cy="528" rx="222" ry="28" fill="#baa07a"/>
+  <g stroke="#233d36" stroke-width="6" stroke-linejoin="round">
+    <path fill="#f8ecd5" d="M182 346h356v173H182z"/>
+    <path fill="#cf633d" d="M157 354l126-111h180l104 111z"/>
+    <path fill="url(#roof)" d="M157 354l126-111h180l104 111z" stroke="none"/>
+    <path fill="#f8ecd5" d="M247 313h233v56H247z"/>
+    <path fill="#96b2a2" d="M209 397h113v73H209z"/>
+    <path fill="#365a50" d="M343 397h59v122h-59z"/>
+    <path fill="#96b2a2" d="M423 397h88v73h-88z"/>
+    <path d="M265 398v71m204-71v71" fill="none" stroke-width="3"/>
+    <path d="M210 438h110m104 0h86" fill="none" stroke-width="3"/>
+  </g>
+  <text x="363" y="349" text-anchor="middle" fill="#233d36" font-family="Georgia,serif" font-weight="bold" font-size="29" letter-spacing="3">REEF SHACK</text>
+  <circle cx="389" cy="463" r="4" fill="#f2c467"/>
+  <g fill="none" stroke="#456d59" stroke-width="5" stroke-linecap="round">
+    <path d="M84 560q-7-36-32-58m32 58q-3-43 14-73m-14 73q7-23 33-36m500 17q-9-35-30-51m30 51q3-43 24-67m-24 67q18-26 40-26"/>
+  </g>
+  <path fill="url(#paper)" d="M0 0h720v620H0z"/>
+</svg>
